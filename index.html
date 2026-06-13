@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TODO: 替换为你的实际信息 -->
+    <title>[Your Name] - Personal Website</title>
+    <meta name="description" content="[Your Description] - Personal portfolio showcasing projects, skills, and experience." />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourusername.github.io/my-website/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourusername.github.io/my-website/" />
+    <meta property="og:title" content="[Your Name] - Personal Website" />
+    <meta property="og:description" content="[Your Description] - Personal portfolio showcasing projects, skills, and experience." />
+    <meta property="og:image" content="https://placehold.co/1200x630/1a1a2e/cyan?text=Personal+Website" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://yourusername.github.io/my-website/" />
+    <meta property="twitter:title" content="[Your Name] - Personal Website" />
+    <meta property="twitter:description" content="[Your Description] - Personal portfolio showcasing projects, skills, and experience." />
+    <meta property="twitter:image" content="https://placehold.co/1200x630/1a1a2e/cyan?text=Personal+Website" />
+
+    <script>
+      (function() {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

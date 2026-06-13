@@ -1,0 +1,23 @@
+schema: spec-driven
+
+context: |
+  项目: 个人品牌站（Personal Website）
+  技术栈: React19 + Vite7 + Typescript + Tailwind CSS v4
+  部署: Github Pages, base path 为/my-website/
+  涉及风格: 科技感，动态粒子风，支持高/暗切换
+  性能: 首页加载 < 2秒， 所有图片使用lazy loading
+
+rules:
+  proposal:
+    - 必须明确写出out-of-scope（不做什么）
+    - 必须评估对象有功能的影响
+  specs:
+    - 使用Given/When/Then 格式描述交互行为
+    - 每个spec 必须包含至少一个边界/异常场景
+  tasks:
+    - 每个任务粒度不超过30分钟
+    - 按Phase分组 每个Phase结束后等待我确认
+
+Languages: |
+  Generate all artifacts in Simplified Chinese.
+  Use English for code-related terms.
